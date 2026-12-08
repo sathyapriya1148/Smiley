@@ -768,6 +768,7 @@ footer {
 
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/978dfb46-5d1c-43df-b078-776aa11072f5" />
 
 
 
